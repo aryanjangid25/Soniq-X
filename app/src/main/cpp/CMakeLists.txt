@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(acoustix CXX)
+add_library(acoustix SHARED native.cpp ggwave/src/ggwave.cpp)
+target_include_directories(acoustix PRIVATE ggwave/include)
+target_link_options(acoustix PRIVATE "-Wl,-z,max-page-size=16384")
