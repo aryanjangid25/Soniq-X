@@ -20,3 +20,9 @@ Android Studio with NDK and CMake 3.22.1, Gradle 8.9, JDK 21 (the setup used her
 - History and reports are unencrypted files in app-private storage. No database.
 - Unit test in the project covers the packet codec only. No integration tests.
 - No security audit.
+
+## Credits
+- [ggwave](https://github.com/ggerganov/ggwave) by Georgi Gerganov (MIT License), used for data-over-sound.
+  License: app/src/main/cpp/ggwave/LICENSE
+- Built with AI assistance (Claude) for code and documentation.
+- Reed-Solomon error correction by Mike Lubinets (MIT License), bundled with ggwave.
